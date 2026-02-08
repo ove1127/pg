@@ -1,283 +1,1019 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luxury PG Near North Campus | DU</title>
+  <title>Premium Student PG Near North Campus | Delhi University</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root{
-      --primary:#6c5ce7;
-      --secondary:#00cec9;
-      --dark:#0f1222;
-      --light:#f8f9ff;
-      --whatsapp:#25d366;
+    :root {
+      --primary: #6c5ce7;
+      --primary-dark: #5741d0;
+      --secondary: #00cec9;
+      --accent: #fd79a8;
+      --dark: #0f1222;
+      --light: #f8f9ff;
+      --whatsapp: #25d366;
+      --success: #00b894;
+      --warning: #fdcb6e;
     }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      font-family:'Poppins',sans-serif;
-      background:var(--light);
-      color:#222;
-      overflow-x:hidden;
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
-    a{text-decoration:none}
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--light);
+      color: #222;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    
+    a {
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
 
-```
-/* HERO */
-.hero{
-  min-height:100vh;
-  background:linear-gradient(120deg,rgba(15,18,34,.85),rgba(108,92,231,.75)),url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267');
-  background-size:cover;
-  background-position:center;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  color:white;
-  padding:40px 20px;
-}
-.hero h1{
-  font-size:3.5rem;
-  line-height:1.2;
-  margin-bottom:15px;
-}
-.hero p{
-  font-size:1.2rem;
-  max-width:700px;
-  margin:0 auto 35px;
-  opacity:.95;
-}
-.cta-group{
-  display:flex;
-  gap:15px;
-  justify-content:center;
-  flex-wrap:wrap;
-}
-.btn{
-  padding:16px 34px;
-  border-radius:60px;
-  font-weight:600;
-  font-size:1rem;
-  transition:.3s ease;
-  display:inline-block;
-}
-.btn-primary{
-  background:var(--whatsapp);
-  color:white;
-  box-shadow:0 15px 40px rgba(0,0,0,.35);
-}
-.btn-primary:hover{transform:translateY(-3px)}
-.btn-secondary{
-  background:white;
-  color:var(--dark);
-}
+    /* NAVIGATION */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      z-index: 999;
+      padding: 18px 0;
+    }
+    
+    nav .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    nav .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    
+    nav .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+    
+    nav .nav-links a {
+      color: var(--dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    
+    nav .nav-links a:hover {
+      color: var(--primary);
+    }
+    
+    nav .nav-cta {
+      background: var(--whatsapp);
+      color: white;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    nav .nav-cta:hover {
+      background: #1fb855;
+      transform: translateY(-2px);
+    }
 
-/* SECTIONS */
-section{
-  padding:90px 20px;
-  max-width:1200px;
-  margin:auto;
-}
-.section-title{
-  text-align:center;
-  margin-bottom:60px;
-}
-.section-title h2{
-  font-size:2.6rem;
-  color:var(--dark);
-  margin-bottom:10px;
-}
-.section-title p{
-  max-width:650px;
-  margin:auto;
-  color:#555;
-}
+    /* HERO SECTION */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, rgba(15, 18, 34, 0.88), rgba(108, 92, 231, 0.8)), 
+                  url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1600');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 120px 20px 80px;
+      position: relative;
+    }
+    
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(108, 92, 231, 0.3), transparent 50%);
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+    }
+    
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      margin-bottom: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .hero h1 {
+      font-size: 4rem;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      font-weight: 700;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+    
+    .hero h1 span {
+      background: linear-gradient(120deg, #00cec9, #a29bfe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      opacity: 0.95;
+      line-height: 1.7;
+    }
+    
+    .cta-group {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 50px;
+    }
+    
+    .btn {
+      padding: 18px 40px;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    
+    .btn-primary {
+      background: var(--whatsapp);
+      color: white;
+      box-shadow: 0 20px 50px rgba(37, 211, 102, 0.4);
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 25px 60px rgba(37, 211, 102, 0.5);
+    }
+    
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--dark);
+      backdrop-filter: blur(10px);
+    }
+    
+    .btn-secondary:hover {
+      background: white;
+      transform: translateY(-4px);
+    }
+    
+    .hero-features {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 50px;
+    }
+    
+    .hero-feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 12px 24px;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    
+    .hero-feature span {
+      font-size: 1.3rem;
+    }
 
-/* CARDS */
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:35px;
-}
-.card{
-  background:white;
-  border-radius:24px;
-  overflow:hidden;
-  box-shadow:0 20px 50px rgba(0,0,0,.08);
-  transition:.4s ease;
-}
-.card:hover{transform:translateY(-8px)}
-.card img{
-  width:100%;
-  height:220px;
-  object-fit:cover;
-}
-.card-content{
-  padding:25px;
-}
-.card h3{
-  margin-top:0;
-  color:var(--primary);
-}
+    /* TRUST BADGES */
+    .trust-section {
+      background: white;
+      padding: 50px 20px;
+      box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.05);
+    }
+    
+    .trust-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    
+    .trust-item {
+      text-align: center;
+    }
+    
+    .trust-item .number {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    
+    .trust-item .label {
+      color: #666;
+      font-size: 0.95rem;
+    }
 
-/* AMENITIES */
-.pill-container{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:15px;
-}
-.pill{
-  background:white;
-  padding:14px 22px;
-  border-radius:40px;
-  box-shadow:0 10px 25px rgba(0,0,0,.08);
-  font-size:.95rem;
-}
+    /* SECTIONS */
+    section {
+      padding: 100px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    
+    .section-title {
+      text-align: center;
+      margin-bottom: 70px;
+    }
+    
+    .section-badge {
+      display: inline-block;
+      background: linear-gradient(120deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 6px 18px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    
+    .section-title h2 {
+      font-size: 3rem;
+      color: var(--dark);
+      margin-bottom: 15px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    
+    .section-title p {
+      max-width: 700px;
+      margin: auto;
+      color: #666;
+      font-size: 1.1rem;
+    }
 
-/* CTA STRIP */
-.cta-strip{
-  background:linear-gradient(120deg,var(--primary),var(--secondary));
-  color:white;
-  padding:70px 20px;
-  text-align:center;
-}
-.cta-strip h2{
-  font-size:2.4rem;
-  margin-bottom:15px;
-}
+    /* ROOM CARDS */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 40px;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+      position: relative;
+    }
+    
+    .card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+    }
+    
+    .card-badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--success);
+      color: white;
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      z-index: 2;
+    }
+    
+    .card-img-wrapper {
+      position: relative;
+      overflow: hidden;
+      height: 260px;
+    }
+    
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    
+    .card:hover img {
+      transform: scale(1.08);
+    }
+    
+    .card-content {
+      padding: 30px;
+    }
+    
+    .card h3 {
+      margin: 0 0 12px 0;
+      color: var(--primary);
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    
+    .card p {
+      color: #666;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+    
+    .card-price {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+      border-top: 2px solid #f0f0f0;
+    }
+    
+    .price {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    
+    .price span {
+      font-size: 0.9rem;
+      color: #999;
+      font-weight: 400;
+    }
+    
+    .card-cta {
+      background: linear-gradient(120deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    
+    .card-cta:hover {
+      transform: scale(1.05);
+    }
 
-/* FOOTER */
-footer{
-  background:var(--dark);
-  color:#aaa;
-  text-align:center;
-  padding:50px 20px;
-}
-footer a{
-  color:white;
-  background:var(--whatsapp);
-  padding:14px 32px;
-  border-radius:50px;
-  display:inline-block;
-  margin-top:15px;
-  font-weight:600;
-}
+    /* AMENITIES */
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+    
+    .amenity-card {
+      background: white;
+      padding: 35px 25px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    
+    .amenity-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    }
+    
+    .amenity-icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+    
+    .amenity-card h4 {
+      margin: 0 0 8px 0;
+      color: var(--dark);
+      font-size: 1.1rem;
+    }
+    
+    .amenity-card p {
+      color: #666;
+      font-size: 0.9rem;
+      margin: 0;
+    }
 
-/* FLOATING WHATSAPP */
-.float-whatsapp{
-  position:fixed;
-  bottom:25px;
-  right:25px;
-  background:var(--whatsapp);
-  color:white;
-  width:60px;
-  height:60px;
-  border-radius:50%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:28px;
-  box-shadow:0 15px 40px rgba(0,0,0,.35);
-  z-index:1000;
-}
+    /* WHY CHOOSE US */
+    .features-section {
+      background: linear-gradient(135deg, #f8f9ff 0%, #e8edff 100%);
+      padding: 100px 20px;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    
+    .feature-box {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 24px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+      text-align: center;
+      border: 2px solid transparent;
+      transition: all 0.3s ease;
+    }
+    
+    .feature-box:hover {
+      border-color: var(--primary);
+      transform: translateY(-5px);
+    }
+    
+    .feature-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(120deg, var(--primary), var(--secondary));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin: 0 auto 20px;
+      color: white;
+    }
+    
+    .feature-box h3 {
+      margin: 0 0 12px 0;
+      font-size: 1.3rem;
+      color: var(--dark);
+    }
+    
+    .feature-box p {
+      color: #666;
+      line-height: 1.6;
+      margin: 0;
+    }
 
-@media(max-width:768px){
-  .hero h1{font-size:2.4rem}
-  .section-title h2{font-size:2rem}
-}
-```
+    /* LOCATION SECTION */
+    .location-section {
+      background: white;
+    }
+    
+    .map-wrapper {
+      max-width: 1100px;
+      margin: auto;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
+    }
+    
+    .map-wrapper iframe {
+      border: 0;
+    }
 
+    /* CTA STRIP */
+    .cta-strip {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: white;
+      padding: 90px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .cta-strip::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+      opacity: 0.3;
+    }
+    
+    .cta-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: auto;
+    }
+    
+    .cta-strip h2 {
+      font-size: 2.8rem;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    
+    .cta-strip p {
+      font-size: 1.2rem;
+      margin-bottom: 35px;
+      opacity: 0.95;
+    }
+    
+    .cta-strip .btn {
+      background: white;
+      color: var(--primary);
+      font-size: 1.1rem;
+      padding: 20px 50px;
+    }
+    
+    .cta-strip .btn:hover {
+      background: #f8f9ff;
+      transform: translateY(-4px) scale(1.02);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--dark);
+      color: #aaa;
+      padding: 70px 20px 30px;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+    
+    .footer-section h3 {
+      color: white;
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+    }
+    
+    .footer-section p {
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    
+    .footer-section ul {
+      list-style: none;
+    }
+    
+    .footer-section ul li {
+      margin-bottom: 12px;
+    }
+    
+    .footer-section ul li a {
+      color: #aaa;
+      transition: color 0.3s ease;
+    }
+    
+    .footer-section ul li a:hover {
+      color: white;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    
+    .social-links a {
+      width: 45px;
+      height: 45px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: white;
+    }
+    
+    .social-links a:hover {
+      background: var(--primary);
+    }
+    
+    .footer-cta {
+      background: var(--whatsapp);
+      color: white;
+      padding: 16px 40px;
+      border-radius: 50px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      margin-top: 15px;
+    }
+    
+    .footer-cta:hover {
+      background: #1fb855;
+      transform: translateY(-2px);
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    /* FLOATING WHATSAPP */
+    .float-whatsapp {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--whatsapp);
+      color: white;
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      box-shadow: 0 20px 50px rgba(37, 211, 102, 0.5);
+      z-index: 1000;
+      animation: pulse 2s infinite;
+    }
+    
+    .float-whatsapp:hover {
+      transform: scale(1.1);
+      background: #1fb855;
+    }
+    
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 20px 50px rgba(37, 211, 102, 0.5);
+      }
+      50% {
+        box-shadow: 0 20px 60px rgba(37, 211, 102, 0.7);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav .nav-links {
+        gap: 15px;
+      }
+      
+      nav .nav-links a:not(.nav-cta) {
+        display: none;
+      }
+      
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+      
+      .hero p {
+        font-size: 1.1rem;
+      }
+      
+      .section-title h2 {
+        font-size: 2.2rem;
+      }
+      
+      .trust-container {
+        gap: 30px;
+      }
+      
+      .hero-features {
+        gap: 20px;
+      }
+      
+      .cta-strip h2 {
+        font-size: 2rem;
+      }
+    }
   </style>
 </head>
 <body>
 
-<a href="https://wa.me/91XXXXXXXXXX" class="float-whatsapp">💬</a>
+<!-- NAVIGATION -->
+<nav>
+  <div class="container">
+    <div class="logo">🏠 Premium PG</div>
+    <div class="nav-links">
+      <a href="#rooms">Rooms</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#location">Location</a>
+      <a href="https://wa.me/91XXXXXXXXXX" class="nav-cta">
+        💬 Book Now
+      </a>
+    </div>
+  </div>
+</nav>
 
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/91XXXXXXXXXX" class="float-whatsapp" aria-label="Chat on WhatsApp">💬</a>
+
+<!-- HERO SECTION -->
 <div class="hero">
-  <div>
-    <h1>North Campus ka Most Premium Student PG</h1>
-    <p>Designed for Delhi University students who want comfort, safety, aesthetics, and a peaceful place to call home.</p>
+  <div class="hero-content">
+    <div class="hero-badge">✨ Premium Student Accommodation</div>
+    <h1>North Campus का Most <span>Premium</span> Student PG</h1>
+    <p>Experience luxury living designed exclusively for Delhi University students. Safe, comfortable, and aesthetically beautiful spaces that feel like home.</p>
     <div class="cta-group">
-      <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-primary">WhatsApp Us</a>
-      <a href="#rooms" class="btn btn-secondary">View Rooms</a>
+      <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-primary">
+        💬 WhatsApp Us Now
+      </a>
+      <a href="#rooms" class="btn btn-secondary">
+        🏠 Explore Rooms
+      </a>
+    </div>
+    <div class="hero-features">
+      <div class="hero-feature">
+        <span>✓</span>
+        <div>CCTV Security</div>
+      </div>
+      <div class="hero-feature">
+        <span>✓</span>
+        <div>5 Min from Metro</div>
+      </div>
+      <div class="hero-feature">
+        <span>✓</span>
+        <div>Home-Style Meals</div>
+      </div>
     </div>
   </div>
 </div>
 
+<!-- TRUST SECTION -->
+<div class="trust-section">
+  <div class="trust-container">
+    <div class="trust-item">
+      <div class="number">500+</div>
+      <div class="label">Happy Students</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">4.8★</div>
+      <div class="label">Average Rating</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">24/7</div>
+      <div class="label">Security & Support</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">100%</div>
+      <div class="label">Hygiene Standards</div>
+    </div>
+  </div>
+</div>
+
+<!-- ROOMS SECTION -->
 <section id="rooms">
   <div class="section-title">
+    <span class="section-badge">Our Rooms</span>
     <h2>Beautiful Rooms & Spaces</h2>
-    <p>Thoughtfully designed rooms with premium interiors and plenty of natural light.</p>
+    <p>Thoughtfully designed rooms with premium interiors, plenty of natural light, and everything you need for focused study and comfortable living.</p>
   </div>
   <div class="grid">
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" />
+      <div class="card-badge">Most Popular</div>
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800" alt="Single Sharing Room" />
+      </div>
       <div class="card-content">
         <h3>Single Sharing</h3>
-        <p>Private rooms with study desk, storage, and calm vibes.</p>
+        <p>Your private sanctuary with study desk, spacious storage, AC, and serene vibes perfect for focused studies.</p>
+        <div class="card-price">
+          <div class="price">₹12,000<span>/month</span></div>
+          <a href="https://wa.me/91XXXXXXXXXX?text=I'm interested in Single Sharing Room" class="card-cta">Book Now</a>
+        </div>
       </div>
     </div>
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c" />
+      <div class="card-badge">Best Value</div>
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=800" alt="Double Sharing Room" />
+      </div>
       <div class="card-content">
         <h3>Double Sharing</h3>
-        <p>Spacious, affordable and perfect for students who like company.</p>
+        <p>Spacious and affordable option perfect for students who enjoy companionship while maintaining personal space.</p>
+        <div class="card-price">
+          <div class="price">₹8,000<span>/month</span></div>
+          <a href="https://wa.me/91XXXXXXXXXX?text=I'm interested in Double Sharing Room" class="card-cta">Book Now</a>
+        </div>
       </div>
     </div>
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" />
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Common Areas" />
+      </div>
       <div class="card-content">
         <h3>Common Areas</h3>
-        <p>Relax, study or chill in clean and peaceful common spaces.</p>
+        <p>Relax, study together, or unwind in our clean, peaceful, and aesthetically designed common spaces.</p>
+        <div class="card-price">
+          <div class="price">Included</div>
+          <a href="https://wa.me/91XXXXXXXXXX?text=I want to know more about the PG" class="card-cta">Learn More</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<!-- AMENITIES SECTION -->
+<section id="amenities">
   <div class="section-title">
-    <h2>All Amenities You Need</h2>
-    <p>No compromises on comfort, hygiene, or safety.</p>
+    <span class="section-badge">Amenities</span>
+    <h2>Everything You Need, Nothing You Don't</h2>
+    <p>Premium facilities designed to make your student life comfortable, convenient, and stress-free.</p>
   </div>
-  <div class="pill-container">
-    <div class="pill">High-Speed WiFi</div>
-    <div class="pill">Home-Style Meals</div>
-    <div class="pill">RO Water</div>
-    <div class="pill">Daily Cleaning</div>
-    <div class="pill">Power Backup</div>
-    <div class="pill">Washing Machine</div>
-    <div class="pill">CCTV Security</div>
-    <div class="pill">Metro Nearby</div>
+  <div class="amenities-grid">
+    <div class="amenity-card">
+      <div class="amenity-icon">📶</div>
+      <h4>High-Speed WiFi</h4>
+      <p>100 Mbps fiber connection for seamless online classes</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">🍽️</div>
+      <h4>Home-Style Meals</h4>
+      <p>3 nutritious meals daily with North & South Indian options</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">💧</div>
+      <h4>RO Purified Water</h4>
+      <p>24/7 clean drinking water on every floor</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">🧹</div>
+      <h4>Daily Housekeeping</h4>
+      <p>Professional cleaning service for rooms & common areas</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">⚡</div>
+      <h4>Power Backup</h4>
+      <p>Uninterrupted electricity with backup generator</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">👕</div>
+      <h4>Washing Machine</h4>
+      <p>Self-service laundry facilities available</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">📹</div>
+      <h4>CCTV Security</h4>
+      <p>24/7 surveillance with professional security guard</p>
+    </div>
+    <div class="amenity-card">
+      <div class="amenity-icon">🚇</div>
+      <h4>Metro Nearby</h4>
+      <p>5-minute walk to North Campus metro station</p>
+    </div>
   </div>
 </section>
 
-<section>
+<!-- WHY CHOOSE US -->
+<div class="features-section">
   <div class="section-title">
-    <h2>📍 Find Us Easily</h2>
-    <p>Located close to North Campus colleges with excellent metro and road connectivity.</p>
+    <span class="section-badge">Why Us</span>
+    <h2>Why Students Choose Us</h2>
+    <p>We're not just a PG — we're your home away from home.</p>
   </div>
-  <div style="max-width:1000px;margin:auto;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.12);">
-    <iframe src="https://www.google.com/maps?q=North+Campus+University+of+Delhi&output=embed" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <div class="features-grid">
+    <div class="feature-box">
+      <div class="feature-icon">🛡️</div>
+      <h3>Safe & Secure</h3>
+      <p>CCTV coverage, secure entry systems, and 24/7 security personnel ensure your complete safety.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">✨</div>
+      <h3>Premium Interiors</h3>
+      <p>Aesthetic, Instagram-worthy rooms with modern furniture and thoughtful design.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">🍲</div>
+      <h3>Healthy Food</h3>
+      <p>Hygienic kitchen, balanced nutrition, and home-style cooking that tastes like mom made it.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">📚</div>
+      <h3>Study-Friendly</h3>
+      <p>Quiet environment, study tables in rooms, and dedicated spaces for focused learning.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">🤝</div>
+      <h3>Supportive Community</h3>
+      <p>Live with like-minded DU students, make friends, and create memories.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">💰</div>
+      <h3>Transparent Pricing</h3>
+      <p>No hidden charges, flexible payment options, and great value for money.</p>
+    </div>
   </div>
-</section>
-
-<div class="cta-strip">
-  <h2>Limited Rooms for North Campus Students</h2>
-  <p>Secure your stay before the admission rush begins.</p>
-  <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-primary">Book on WhatsApp</a>
 </div>
 
+<!-- LOCATION SECTION -->
+<section id="location" class="location-section">
+  <div class="section-title">
+    <span class="section-badge">Location</span>
+    <h2>📍 Perfectly Located Near North Campus</h2>
+    <p>Walking distance to all major DU colleges with excellent metro and bus connectivity.</p>
+  </div>
+  <div class="map-wrapper">
+    <iframe 
+      src="https://www.google.com/maps?q=North+Campus+University+of+Delhi&output=embed" 
+      width="100%" 
+      height="500" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-content">
+    <h2>⚡ Limited Rooms Available!</h2>
+    <p>Don't miss out — secure your premium accommodation before the admission rush begins. Book your spot today!</p>
+    <a href="https://wa.me/91XXXXXXXXXX?text=I want to book a room at Premium PG" class="btn btn-primary">
+      📱 Book Your Room on WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
 <footer>
-  <p>📍 Near North Campus, University of Delhi</p>
-  <a href="https://wa.me/91XXXXXXXXXX">Chat on WhatsApp</a>
-  <p style="margin-top:20px;font-size:.85rem">© 2026 Premium Student PG</p>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>🏠 Premium PG</h3>
+      <p>North Campus's most trusted student accommodation, providing safe, comfortable, and premium living spaces since 2018.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+      </div>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#rooms">Our Rooms</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p>📍 Near North Campus<br>University of Delhi<br>Delhi - 110007</p>
+      <p>📞 +91 XXXXXXXXXX<br>✉️ info@premiumpg.com</p>
+    </div>
+    <div class="footer-section">
+      <h3>Get in Touch</h3>
+      <p>Have questions? We're here to help! Chat with us on WhatsApp for instant responses.</p>
+      <a href="https://wa.me/91XXXXXXXXXX" class="footer-cta">
+        💬 Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Premium Student PG. All rights reserved. | Made with ❤️ for DU Students</p>
+  </div>
 </footer>
 
 </body>
 </html>
-
